@@ -36,7 +36,7 @@
     "@astrojs/check": "0.9.12",
     "smol-toml": "1.9.1",
     "typescript": "6.0.3",
-    "wrangler": "4.157.0"
+    "wrangler": "4.172.1"
   },
   "allowScripts": {
     "esbuild": true,
